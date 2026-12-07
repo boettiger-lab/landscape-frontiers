@@ -21,21 +21,7 @@
     "transcription_model": {
       "value": "gemma"
     },
-    "default_endpoint": "https://openrouter.ai/api/v1",
-    "models": [
-      {
-        "value": "anthropic/claude-sonnet-5",
-        "label": "Claude Sonnet 5"
-      },
-      {
-        "value": "google/gemini-2.5-flash",
-        "label": "Gemini Flash"
-      },
-      {
-        "value": "moonshotai/kimi-k2",
-        "label": "Kimi K2"
-      }
-    ]
+    "default_endpoint": "https://openrouter.ai/api/v1"
   },
   "welcome": {
     "message": "Hi! I help you explore the biodiversity · climate · economy trade-offs behind Polasky et al. 2026 (Science). Draw an area or name a country, and I'll show where it sits on its efficiency frontier. Try:",
