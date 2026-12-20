@@ -10,10 +10,10 @@ All analysis is on a common H3 resolution-5 grid (about 8,000 ha, the paper's pa
 
 | Objective | Layers | Value per cell |
 |---|---|---|
-| Biodiversity | `iucn-richness-2025` hex (`combined_sr`, `combined_thr_sr`, `combined_rwr`; res 5) | the largest of the three, each min-max normalized, as in the paper. Ecoregion rarity from `wwf-ecoregions-2017` and forest intactness `flii` can be added |
-| Climate | `irrecoverable-carbon` 2024 hex (`carbon`, Mg C; res 9, summed to h5) for the irrecoverable stock; carbon for each land use from the `carbon-zones` hex joined to the `carbon-by-zone-lulc` lookup (t C/ha by zone and land-use class) | total irrecoverable carbon; carbon under each alternative |
+| Biodiversity | `iucn` hex (`combined_sr`, `combined_thr_sr`, `combined_rwr`; res 5) | the largest of the three, each min-max normalized, as in the paper. Ecoregion rarity from `ecoregion/wwf-ecoregions-2017` and forest intactness `flii` can be added |
+| Climate | `carbon` 2024 hex (`carbon`, Mg C; res 9, summed to h5) for the irrecoverable stock; carbon for each land use from the `carbon-zones` hex joined to the `carbon-by-zone-lulc` lookup (t C/ha by zone and land-use class) | total irrecoverable carbon; carbon under each alternative |
 | Net economic value | `nci-frontiers` hex (res 5): revenue densities `crop_current_usd_ha`, `crop_irrig_usd_ha`, `crop_rainfed_usd_ha`, `palm_current_usd_ha`, `grazing_usd_ha`, and forestry `forestry_usd_ha` (res 8), less the alternative's transition cost | production value minus transition cost, per alternative |
-| Constraint | `wdpa` hex with `IUCN_CAT` in Ia, Ib, II, III or IV (h8, parent at res 5) | no production allowed |
+| Constraint | `wdpa/wdpa` hex with `IUCN_CAT` in Ia, Ib, II, III or IV (h8, parent at res 5) | no production allowed |
 | Transition cost | `nci-frontiers` `tran-cost-*` hex for all 13 alternatives (res 8, annualized 2015 USD per year, summed to h5). Four alternatives (sustainable-current, grazing-expansion, forestry-expansion, fixedarea-intensified-rainfed) are a genuine zero in the model | annualized cost of switching to each alternative |
 
 Revenue, methane and FLII are densities: average them, never sum them. The carbon hex and the transition-cost hex hold totals, so they sum.

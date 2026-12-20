@@ -40,8 +40,8 @@
   },
   "collections": [
     {
-      "collection_id": "irrecoverable-carbon",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/stac-collection.json",
+      "collection_id": "carbon",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/collection.json",
       "assets": [
         {
           "id": "v2-irrecoverable-2024-cog",
@@ -53,8 +53,8 @@
       ]
     },
     {
-      "collection_id": "iucn-richness-2025",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/stac-collection.json",
+      "collection_id": "iucn",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/collection.json",
       "assets": [
         {
           "id": "combined-sr-cog",
@@ -81,7 +81,7 @@
     },
     {
       "collection_id": "nci-frontiers",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-nci-frontiers/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-nci-frontiers/collection.json",
       "assets": [
         {
           "id": "crop-current-cog",
@@ -128,8 +128,8 @@
       ]
     },
     {
-      "collection_id": "wwf-ecoregions-2017",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-ecoregion/wwf-ecoregions-2017/stac-collection.json",
+      "collection_id": "ecoregion/wwf-ecoregions-2017",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-ecoregion/wwf-ecoregions-2017/collection.json",
       "assets": [
         {
           "id": "ecoregion-pmtiles",
@@ -146,8 +146,8 @@
       ]
     },
     {
-      "collection_id": "wdpa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/stac-collection.json",
+      "collection_id": "wdpa/wdpa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/collection.json",
       "assets": [
         {
           "id": "wdpa-pmtiles",
@@ -165,8 +165,8 @@
       ]
     },
     {
-      "collection_id": "overture-divisions-countries-2026-02-18",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/countries/stac-collection.json",
+      "collection_id": "overturemaps/2026-02-18.0/countries",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/countries/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -180,8 +180,8 @@
       ]
     },
     {
-      "collection_id": "overture-divisions-regions-2026-02-18",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/regions/stac-collection.json",
+      "collection_id": "overturemaps/2026-02-18.0/regions",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/regions/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -197,17 +197,17 @@
   ],
   "plugins": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/mcp.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/mcp.js",
       "options": {
         "url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
         "prompt": "geospatial-analyst"
       }
     },
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/hex.js",
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/charts.js",
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/draw.js",
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/hex.js",
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/charts.js",
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/draw.js",
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/uploads.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/uploads.js",
       "options": {}
     }
   ],
